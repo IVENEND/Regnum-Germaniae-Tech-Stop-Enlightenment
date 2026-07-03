@@ -1,1 +1,1 @@
-# Submod of Regnum Germaniae. Techtree stop in Renaissance Era.
+# Submod of Regnum Germaniae. Techtree stop in Enlightenment Era.
