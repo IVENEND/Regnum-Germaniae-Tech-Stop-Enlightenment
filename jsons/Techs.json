@@ -496,13 +496,12 @@
 	{
 		"columnNumber": 12,
 		"era": "Industrial era",
-		"techCost": 1600,
+		"techCost": 999999999,
 		"buildingCost": 300,
 		"wonderCost": 750,
 		"techs": [
 			{
 				"name": "Armour Plating",
-				"cost": 1800,
 				"row": 1,
 				"prerequisites": ["You... shall not... PASS!!"],
 				"quote": "'Placeholder.' - Placeholder"
@@ -516,7 +515,6 @@
 			},
 			{
 				"name": "Romanticism",
-				"cost": 1800,
 				"row": 4,
 				"prerequisites": ["You... shall not... PASS!!"],
 				"quote": "'Placeholder.' - Placeholder"
