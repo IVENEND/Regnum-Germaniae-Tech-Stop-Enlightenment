@@ -383,9 +383,9 @@
 	{
 		"columnNumber": 9,
 		"era": "Enlightenment era",
-		"techCost": 1200,
-		"buildingCost": 250,
-		"wonderCost": 625,
+		"techCost": 1600,
+		"buildingCost": 300,
+		"wonderCost": 750,
 		"techs": [
 			{
 				"name": "Navigation",
@@ -432,9 +432,9 @@
 	{
 		"columnNumber": 10,
 		"era": "Enlightenment era",
-		"techCost": 1500,
-		"buildingCost": 250,
-		"wonderCost": 625,
+		"techCost": 2350,
+		"buildingCost": 360,
+		"wonderCost": 900,
 		"techs": [
 			{
 				"name": "Warships",
