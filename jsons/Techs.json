@@ -471,7 +471,7 @@
 				"quote": "'The nation that destroys its soil destroys itself.' - Franklin Delano Roosevelt"
 			},
 			{
-				"name": "Fortification",
+				"name": "Tech.Fortification",
 				"row": 9,
 				"prerequisites": ["Flintlock","Combined Arms"],
 				"quote": "'Greatness is nothing unless it be lasting.' - Napoleon Bonaparte"
@@ -488,7 +488,7 @@
 			{
 				"name": "You... shall not... PASS!!",
 				"row": 6,
-				"prerequisites": ["Warships","Natural History","Scientific Theory","Manufacturing","Fertilizer","Fortification",],
+				"prerequisites": ["Warships","Natural History","Scientific Theory","Manufacturing","Fertilizer","Tech.Fortification",],
 				"uniques": ["And now... humanity shall stop inventing. All the science... to trash! May the world never progress any further! Muahahaha...", "Can be continually researched"],
 				"quote": "NO! This isn't supposed how you play the game! You can't pass on from here, I won't allow you. No"
 			},
